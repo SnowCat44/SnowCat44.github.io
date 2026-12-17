@@ -4,4 +4,4 @@ LaTeX는 문서 조판을 위한 소프트웨어 시스템으로, TeX를 더 쉽
 
 ## 항목 목록
 
-[Mathematics](mathematics.md)
+[수학](mathematics.md)
